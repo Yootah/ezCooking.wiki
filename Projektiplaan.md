@@ -6,7 +6,7 @@ Esialgselt planeeritud, et Stanislav teeb andmebaasi, Mark teeb HTMl-i ja CSS-i,
 
 # Esialgne ajakava
 
-Ülejäänud võtete täitmisajad täpsustuvad võtetega lähemalt tutvudes. 
+Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisajad täpsustuvad võtetega lähemalt tutvudes. 
 
 **1. etapp** - ettevalmistused
 * Prorotüüp
