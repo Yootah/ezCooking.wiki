@@ -1,1 +1,1 @@
-Welcome to the ezCooking wiki!
+Kodeerimistkeeltest otsustasime kasutada: XHTML + CSS + Javascript + XSLT + PHP + MySQL, vajadusel ka Python. Samuti kasutame ülikooli serveriteenust ning Codeigniteri raamistikku.
