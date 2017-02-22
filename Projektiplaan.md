@@ -9,7 +9,7 @@ Esialgselt planeeritud, et Stanislav teeb andmebaasi, Mark teeb HTMl-i ja CSS-i,
 Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisajad täpsustuvad võtetega lähemalt tutvudes. 
 
 **1. etapp** - ettevalmistused
-* Prorotüüp
+* Prototüüp
 * Projektiplaan
 * Rakenduse koodirepositooriumi üles seadmine
 
@@ -35,4 +35,4 @@ Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisaja
 **7. etapp** - viimased lihvid
 
 
-**Ühtlasi jälgime kogu aeg, et võtete teostamise tulemusel jääb rakendus vastama jooksvalt hinnatavtele standarditele.**
+**Ühtlasi jälgime kogu aeg, et võtete teostamise tulemusel jääb rakendus vastama jooksvalt hinnatavatele standarditele.**
