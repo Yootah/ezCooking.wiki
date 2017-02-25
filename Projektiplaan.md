@@ -55,9 +55,9 @@ Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisaja
 * 15. Kasutajana soovin, et oleks kiirotsing, mis põhineks ainult sõnadel retsepti pealkirjas ning lühikirjelduses, et leida kiiresti soovitud retsepti.
 * 16. Kasutajana soovin, et oleks täpsem otsing, tänu millele saaks täpsustada retsepti loomise aega ning kategooriat, juhuks kui kiirotsing ei anna soovitud vastet.
 * 17. Kasutajana soovin, et profiililehele ei oleks võimalik siseneda, kui ei ole saidile sisse logitud, sest see vähendaks segadust.
-* 18. Kasutajana soovin, et proofililehel oleks võimalik
-	a) vahetada parooli, 
-	b) muuta nime,
-	d) hallata tellimusi 
-	c) ning hallata oma postitusi, 
+* 18. Kasutajana soovin, et proofililehel oleks võimalik  
+	a) vahetada parooli,   
+	b) muuta nime,  
+	d) hallata tellimusi  
+	c) ning hallata oma postitusi,  
      sest see tooks kasutajaga seotud asjad kokku ühte kohta.
