@@ -37,7 +37,7 @@ Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisaja
 
 **Ühtlasi jälgime kogu aeg, et võtete teostamise tulemusel jääb rakendus vastama jooksvalt hinnatavatele standarditele.**
 
-**Use Cases: 
+#Use Cases: 
 * 1. Kasutajana soovin olla võimeline sisse logida lehele, et postitada oma retspete ja hinnata teiste omi.
 * 2. Kasutajana soovin sisse logides olla võimeline nägema oma profiililehte ning personaalseid postitusi/hinnanguid.
 * 3. Kasutajana sooviksin pealehel näha kõiki uuendusi ning valikuliselt("News" nupult rippmenüüna) oma tellimusi ning populaarseid postitusi, et saaksin soovitud ülevaadet lehe aktiivsusest
