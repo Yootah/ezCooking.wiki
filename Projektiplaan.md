@@ -36,3 +36,28 @@ Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisaja
 
 
 **Ühtlasi jälgime kogu aeg, et võtete teostamise tulemusel jääb rakendus vastama jooksvalt hinnatavatele standarditele.**
+
+**Use Cases: 
+* 1. Kasutajana soovin olla võimeline sisse logida lehele, et postitada oma retspete ja hinnata teiste omi.
+* 2. Kasutajana soovin sisse logides olla võimeline nägema oma profiililehte ning personaalseid postitusi/hinnanguid.
+* 3. Kasutajana sooviksin pealehel näha kõiki uuendusi ning valikuliselt("News" nupult rippmenüüna) oma tellimusi ning populaarseid postitusi, et saaksin soovitud ülevaadet lehe aktiivsusest
+* 4. Kasutajana tahan olla võimeline jagada retsepte, et jagada kogemusi teistega.
+* 5. Kasutajana soovin olla võimeline näha teiste postitusi ja neid hinnata.
+* 6. Kasutajana retsepti lisades soovin olla võimeline lisama koostisained koos kogustega, et oleks selgem ülevaade retseptist.
+* 7. Kasutajana retsepti lisades, soovin olla võimeline lisama koostisainete tootjat ja poodi, kust nad on ostetud, et lihtsutsada retsepti järgimist.
+* 8. Kasutajana soovin olla võimeline lisama oma retseptile pilti roast, et lugejatel oleks parem ülevaade.
+* 9. Kasutajana retsepti koostiosi nähes soovin, et need oleksid pandud paremale poole ekraani nimekirja, kergema nähtavuse jaoks.
+* 10. Kasutajana soovin, et muretsetud koostisade asukohad oleks nähtavad kaardil, mis teeks ülevaate kergemaks.
+* 11. Kasutajana soovin olla võimeline nägema suvalist postitust, vajutades ekraani paremas osas olevat nuppu "Random", et leida midagi huvitavat.
+* 12. Kasutajana soovin, et postitused pealehel oleks ajaliselt jagatud märgendiga, et näha selle retsepti vanust.
+* 13. Kasutajana soovin, et retsepti lisamisel oleks võimalik lisada ka lühikirjeldus, mida näidataks avalehel.
+* 14. Kasutajana soovin, et leheküljel oleks võimalik keelt vahetada parema arusaadavuse huvides.
+* 15. Kasutajana soovin, et oleks kiirotsing, mis põhineks ainult sõnadel retsepti pealkirjas ning lühikirjelduses, et leida kiiresti soovitud retsepti.
+* 16. Kasutajana soovin, et oleks täpsem otsing, tänu millele saaks täpsustada retsepti loomise aega ning kategooriat, juhuks kui kiirotsing ei anna soovitud vastet.
+* 17. Kasutajana soovin, et profiililehele ei oleks võimalik siseneda, kui ei ole saidile sisse logitud, sest see vähendaks segadust.
+* 18. Kasutajana soovin, et proofililehel oleks võimalik
+	a) vahetada parooli, 
+	b) muuta nime,
+	d) hallata tellimusi 
+	c) ning hallata oma postitusi, 
+     sest see tooks kasutajaga seotud asjad kokku ühte kohta.
