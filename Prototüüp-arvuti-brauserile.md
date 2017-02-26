@@ -1,7 +1,7 @@
 # Tavakasutaja vaated
 
 ## Kodulehekülg
-Avaneb klikates navigeerimisribal "News". Rippmenüü võimaldab näha postitusi oma tellitud kategooriates ja populaarsemaid postitusi. 
+Avaneb klikates navigeerimisribal "News". Rippmenüü võimaldab näha postitusi oma tellitud kategooriates ja populaarsemaid (enim tähti kogunud ja/või enim vaadatud) postitusi. Sel juhul asendub "New Today" kiri vastavalt kas "New in Subscriptions" või "Hot right now!" kirjaga.
 ![Main page](http://i.imgur.com/EnOtdgR.png)
 
 ## Registreerumine
