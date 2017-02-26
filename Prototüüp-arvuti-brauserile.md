@@ -14,6 +14,7 @@ Avaneb klikates navigeerimisribal "Log in" (kui pole eelnevalt sisse logitud).
 
 ## Profiil
 Avaneb klikates navigeerimisribal "Profile" (kui on sisse logitud).
+*NB! Sõnumite saatmine ei pruugi jõuda lõpp-produkti!*
 ![Profile](http://i.imgur.com/NmghzmZ.png)
 
 ### Sõnum saadetud
