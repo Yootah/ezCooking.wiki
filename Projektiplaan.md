@@ -46,9 +46,10 @@ Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisaja
 * Automaattestid
 * Jõudlustestid
 
-**7. etapp** - viimased lihvid
-
-**Hetkel välja jäetud**
+**7. etapp** - viimased lihvid  
+võtted puuduvad  
+  
+**Hetkel välja jäetud**:
 * Pangalingi kasutamine
 
 **Ühtlasi jälgime kogu aeg, et võtete teostamise tulemusel jääb rakendus vastama jooksvalt hinnatavatele standarditele.**
