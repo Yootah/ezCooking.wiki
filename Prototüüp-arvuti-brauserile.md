@@ -38,4 +38,4 @@ või vajutada nuppu "Random post!" pealehel.
 
 ## Otsing
 Avaneb, kui valida navigeerimisribalt "Search".
-![Search](http://i.imgur.com/5LLKA5n.png)
+![Search](http://i.imgur.com/8J0qrk9.png)
