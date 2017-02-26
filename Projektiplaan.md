@@ -36,6 +36,8 @@ Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisaja
 * Agregeeritud andmete esitamine
 * mitmekeelne kasutajaliides
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+* Andmete surumine (st. data push)
+
 
 **5. etapp** - optimeerimine
 * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) 
@@ -46,6 +48,8 @@ Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisaja
 
 **7. etapp** - viimased lihvid
 
+**Hetkel välja jäetud**
+* Pangalingi kasutamine
 
 **Ühtlasi jälgime kogu aeg, et võtete teostamise tulemusel jääb rakendus vastama jooksvalt hinnatavatele standarditele.**
 
