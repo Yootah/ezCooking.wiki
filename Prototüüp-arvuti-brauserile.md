@@ -17,11 +17,13 @@ Oma profiil avaneb klikates navigeerimisribal "Profile" (kui on sisse logitud). 
 **NB! Sõnumite saatmine ei pruugi jõuda lõpp-produkti!**
 ![Profile](http://i.imgur.com/DIbCTNC.png)
 
-### Sõnum saadetud
+### *Sõnum saadetud
+**NB! Sõnumite saatmine ei pruugi jõuda lõpp-produkti!**
 Ilmub, kui sõnumikasti kasti kirjutatakse teks ja klikatakse "Send it!" nupul. Sõnumi saanud kasutaja näeb, et tal on 1 sõnum juurde tulnud (vt järgmist).
 ![Message sent](http://i.imgur.com/vV27Xdq.png)
 
-### Sõnum vastu võetud
+### *Sõnum vastu võetud
+**NB! Sõnumite saatmine ei pruugi jõuda lõpp-produkti!**
 Ilmub, kui klikata navigeerimisribal "Messages" (kui on sisse logitud).
 ![Message received](http://i.imgur.com/1shsFgW.png)
 
