@@ -15,13 +15,25 @@ Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisaja
 
 **2. etapp** - paika saab rakenduse skelett ja  lihtsam funktsionaalsus
 * Rakenduse ülesseadmine testkeskkonda 
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustel
+* Leheosade hilisem laadimine
+* CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+* XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
 
 **3. etapp** - rakenduse rikastamine keerukamate elementidega I
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 * Veebilehel sisu esitamine kaardil
+* Interaktiivne ehk rakendusesisene abiinfo
+* AJAX viited (bookmarks)
 
 **4. etapp** - rakenduse rikastamine keerukamate elementidega II
 * Autentimine (ID-kaart)
+* Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
+* Andmete salvestamine andmebaasi
+* Andmebaasi andmete esitamine (sh. JOIN lause)
+* Agregeeritud andmete esitamine
 * mitmekeelne kasutajaliides
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 
