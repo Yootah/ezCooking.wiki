@@ -1,5 +1,5 @@
 # Wireframe
-Esimene interaktiivsuse prototüüp tehti vahendiga Wireframe Sketcher ning sellega saab tutvuda [siin](https://github.com/Yootah/ezCooking/blob/master/temporary%20files/ezCooking_files.zip).
+Esimene interaktiivsuse prototüüp tehti vahendiga Wireframe Sketcher ning seda saab tutvumiseks tõmmata [siit](https://github.com/Yootah/ezCooking/blob/master/temporary%20files/ezCooking_files.zip).
 
 Lehekülgede kujundusest ja struktuurist annab ülevaate teine, graafiline prototüüp, mis valmis interaktiivse variandi põhjal.
 
