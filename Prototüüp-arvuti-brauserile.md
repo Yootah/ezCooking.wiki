@@ -25,7 +25,7 @@ Ilmub, kui klikata navigeerimisribal "Messages" (kui on sisse logitud).
 ![Message received](http://i.imgur.com/1shsFgW.png)
 
 ## Uus postitus
-Avaneb, kui klikata "New post!" nupul, mis asub pealehe külgribal. 
+Avaneb, kui klikata "New post!" nupul, mis asub pealehe külgribal (peab olema sisse logitud).
 ![New post](http://i.imgur.com/5LLKA5n.png)
 
 ## Postituse vaatamine
