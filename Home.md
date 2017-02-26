@@ -14,6 +14,6 @@
 [1. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-1)
 
 ## Meeskond
-Juta Mae
-Mark Henri Pedoson
-Stanislav Belogrivov
+Juta Mae  
+Mark Henri Pedoson  
+Stanislav Belogrivov  
