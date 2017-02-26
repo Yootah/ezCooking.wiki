@@ -6,7 +6,7 @@ Esialgselt planeeritud, et Stanislav teeb andmebaasi, Mark teeb HTMl-i ja CSS-i,
 
 # Esialgne ajakava
 
-Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisajad täpsustuvad võtetega lähemalt tutvudes. 
+Hetkel on planeeritud võtteid 76 - 3 = 73 punkti mahus. Väljajäetud võte(te) saatus selgub projekti jooksul, aga enne 4. etapi lõppu. 
 
 **1. etapp** - ettevalmistused
 * Prototüüp
