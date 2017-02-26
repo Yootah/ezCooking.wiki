@@ -61,3 +61,4 @@ Hetkel on planeeritud võtteid 51 punkti mahus. Ülejäänud võtete täitmisaja
 	d) hallata tellimusi  
 	c) ning hallata oma postitusi,  
      sest see tooks kasutajaga seotud asjad kokku ühte kohta.
+* 19. Kasutajana soovin retsepti luues, olla võimeline kirjeldama seda sammudena, et teha selgemaks retsepti järgimine.
