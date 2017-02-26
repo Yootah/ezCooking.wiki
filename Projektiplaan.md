@@ -79,3 +79,9 @@ võtted puuduvad
 	c) ning hallata oma postitusi,  
      sest see tooks kasutajaga seotud asjad kokku ühte kohta.
 * 19. Kasutajana soovin retsepti luues, olla võimeline kirjeldama seda sammudena, et teha selgemaks retsepti järgimine.
+* 20. Lehekülje administraatorina, soovin olla võimeline postitusi eemaldada, et saaks modereerida kvaliteetseid postitusi.
+* 21. Lehekülje administraatorina sooviksin olla võimeline eemalda inimesi leheküljelt, et inimesed kelle ei ole kõige paremad tagamõtted ei saaks probleem korraldada.
+* 22. Lehekülje kasutajana soovin, et oleks näha kui sisse logimine ei õnnestu, et ei tekiks segadust.
+* 23. Lehekülje kasutajana soovin, et oleks võimalik registeeruda leheküljele ning saaks valida nime, parooli, kinnituseks vanust ja soovi korral pilti, et postitada lehele.
+* 24. Lehekülje administaatorina soovin, et vajadusel oleks võimalik kasutajatele ligipääs uuesti pakkuda, juhul kui on tehtud ebaaus muudatus.
+* 25* Lehekülje kasutajana soovin, et oleks võimalik näha kaarti paremal pool lehel, et oleks näha kus ma olen.
