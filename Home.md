@@ -11,8 +11,8 @@
 
 ## Projekti kulg
 
-[1. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-1)
-[2. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-2)
+[1. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-1)  
+[2. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-2)  
 
 ## Meeskond
 Juta Mae  
