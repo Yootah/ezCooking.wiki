@@ -1,4 +1,3 @@
-# Teine etapp
 Teise etapi lõpuks saavutasime:
 * Rakenduse ülesseadmine testkeskkonda([võte 3.5](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond))   
 
