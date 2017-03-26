@@ -3,4 +3,4 @@ Kolmanda etapi lõpuks saavutasime:
 * XML põhiste keelte kooskasutus ([võte 2.7])
 
 ## Ülevaade tegevustest
-Selleks etappiks on loodud sisselogimine kasutajana(Stanislav), andmete ülespanek andmebaasi(Juta) ning palju katsetusi "Otsingu" tööle saamiseks, mis lõppes kohutavalt- ei õnnestunud (Mark). Suutsime ühendada PHP ja XML, seda kujundada CSS-ga ning andmeid lehel esitada. Uurisime võimalusi kuidas teha AJAX-t ning pidasime silmas, et ei kasutaks liiga palju Javascripti. Võrreldes eelmise korraga on CSS ja HTML korras. Töötame autentimise kallal ja proovime rohkem andmebaasist andmeid kuvada.
+Selleks etappiks on loodud sisselogimine kasutajana(Stanislav) ja uue kasutajate registreerimine(Stanislav), andmete ülespanek andmebaasi(Juta) ning palju katsetusi "Otsingu" tööle saamiseks, mis lõppes kohutavalt- ei õnnestunud (Mark). Suutsime ühendada PHP ja XML, seda kujundada CSS-ga ning andmeid lehel esitada. Uurisime võimalusi kuidas teha AJAX-t ning pidasime silmas, et ei kasutaks liiga palju Javascripti. Võrreldes eelmise korraga on CSS ja HTML korras. Töötame autentimise kallal ja proovime rohkem andmebaasist andmeid kuvada.
