@@ -1,5 +1,5 @@
 Kolmanda etapi lõpuks saavutasime:
-* Andmebaasi ja andmete esitamise http://ezcooking.cs.ut.ee/post ([võte 1.2])
+* Andmebaasi ja andmete esitamise http://ezcooking.cs.ut.ee/post/2 ([võte 1.2])
 * XML põhiste keelte kooskasutus ([võte 2.7])
 
 ## Ülevaade tegevustest
