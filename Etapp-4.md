@@ -9,7 +9,7 @@ Neljanda etapi lõpuks saavutasime:
 
 ## Ülevaade tegevustest
 
-Stanislav ehitas meile keerulise autoriseerimissüsteemi, kasutades selleks Codeigniteri vormi valideerimise vahendeid.  Selle juurde käib ka võimalus registreerimata kasutaja eest sisu ära peita ja/või sisselogitud kasutajale seda rohkem näidata. Registreerimisel teostatav andmete salvestamine toimub nüüd läbi protseduuri. Samuti pani ta kirja kogu lang-failide põhisisu ning pani paika enamiku nende kasutuskohtadest.
+Stanislav ehitas meile keerulise autoriseerimissüsteemi, kasutades selleks Codeigniteri vormi valideerimise vahendeid.  Selle juurde käib ka võimalus registreerimata kasutaja eest sisu ära peita ja/või sisselogitud kasutajale seda rohkem näidata. Registreerimisel teostatav andmete salvestamine toimub nüüd läbi protseduuri. Samuti pani ta kirja kogu lang-failide põhisisu ning pani paika enamiku nende kasutuskohtadest. Lisaselt oli [uuendatud 404 lehe](http://ezcooking.cs.ut.ee/404) sisu. Varem oli see nähtav "Subs" lingi kaudu.
 
 Mark lõpetas kakskeelse kasutajaliisese implementeerimise, tõlkides eestikeelsed variandid ja luues selleks vajalikud nupud-funktsioonid. Meie lehel on nüüd olemas lihtne sisukord, kust saab lehtedele ka skriptivabalt ligi. Plaanis on hiljem kuvada rohkem postituste linke. Hakkama saadi ka otsingulehega, mis kasutab andmete kuvamisel AJAXit. Kõige lõpuks sai meie infolehele ka Google Map, mis näitab meie tiimi koosolekupaika (Kvartali Hesburger).
 
