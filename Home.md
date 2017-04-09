@@ -13,7 +13,7 @@
 
 [1. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-1)  
 [2. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-2)  
-[3. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-3)
+[3. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-3)  
 [4. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-4)  
 
 ## Meeskond
