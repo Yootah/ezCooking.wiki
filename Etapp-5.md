@@ -2,7 +2,7 @@
 Viiendaks etapiks saime tehtud: 
 * Agregeeritud andmete esitamise (1.3) [funktsiooni väljakutse siin](https://github.com/Yootah/ezCooking/blob/8e788ed797f7037b131906e7db53c89af2dffac9/Codeigniter/application/models/Profile_model.php#L4-L9)
 * Interaktiivne abiinfo rohkemates kohtades (1.6) [näiteks siin](https://github.com/Yootah/ezCooking/blob/8e788ed797f7037b131906e7db53c89af2dffac9/Codeigniter/application/views/footer.php#L5-L23), aga ka headeris ja profiililehel.
-* Veidi kohmakalt AJAX viited (1.7) Meil saab salvestada ning edasi/tagasi navigeerida nii Simple Search kui kas Advanced Search režiimis olevale **tühjale** otsingulehele: http://ezcooking.cs.ut.ee/search. See ei kehti küll otsingutulemustega lehe kohta, aga vahest esitamiseks juba piisab. 
+* Veidi kohmakalt AJAX viited (1.7) Meil saab salvestada ning edasi/tagasi navigeerida nii Simple Search (http://ezcooking.cs.ut.ee/search#/simple) kui kas Advanced Search (http://ezcooking.cs.ut.ee/search#/advanced) režiimis olevale **tühjale** otsingulehele. Režiime saab vahetada vastavast nupust, vaikimisi tuleb ette lihtotsing. See ei toimi küll otsingutulemustega lehega, aga vahest esitamiseks juba piisab. Laiendatud otsing on ka alles arendamisel. 
 
 # Funktsionaalsused
 Saime valmis üsna mitu keerulist funktsionaalsust, nende seas
