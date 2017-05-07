@@ -1,6 +1,6 @@
 # JÕUDLUSTESTID
 (Tehtud: Etapp 6)
-Selles etappis me jooksutasime jõudlustestid selleks, et kontrollida, kuidas meie veebirakendus jooksutab. Selleks kasutasime Apache JMeter'it. "Thread Group"-i seaded olid sellised, panime 25 kasutajat, ja kokku +-60 loop'i. Lisaselt, oli tehtud mitu testi väikse Thread'i arvuga, osa nendest ei oli lisatud lõpp tulemusele. Kogu töötamise aeg: 10 minutit
+Selles etappis me jooksutasime jõudlustestid selleks, et kontrollida, kuidas meie veebirakendus jooksutab. Selleks kasutasime Apache JMeter'it. "Thread Group"-i seaded olid sellised, panime 25 kasutajat, ja kokku +-60 loop'i. Lisaks oli tehtud mitu testi väikse Thread'i arvuga, osa nendest ei oli lisatud lõpp tulemusele. Kogu töötamise aeg: 10 minutit
 
 ![JMeter test Results](http://i.imgur.com/jhDPtnC.png)
 
@@ -8,7 +8,7 @@ Kõik leheküljed laadisid keskmiselt kiirem kui 0,5 sekundit. See annab võimal
 
 ## Brauseri laadimise analüüs
 
-Lisaselt uurisime, kuidas toimub lehtede laadimine arvutisse. Siin on näidatud, kuidas laaditakse elemendid [Log In lehe](http://ezcooking.cs.ut.ee/login#/simple) jaoks:
+Lisaks uurisime, kuidas toimub lehtede laadimine arvutisse. Siin on näidatud, kuidas laaditakse elemendid [Log In lehe](http://ezcooking.cs.ut.ee/login#/simple) jaoks:
 
 _'Full page reload' (Ctrl + F5) kaudu_
 ![Full page reload](http://imgur.com/l5Z7q1G.png)
