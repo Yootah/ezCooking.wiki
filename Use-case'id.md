@@ -1,4 +1,4 @@
-Siin on meie seitse kasutusjuhtu, mis katavad kõik kasutajalood:  
+Siin on meie seitse kasutusjuhtu, mis katavad kõik [kasutajalood](https://github.com/Yootah/ezCooking/wiki/Etapp-5#muudatused-kavas):  
   
 **USE CASE #1**  
 Login and view post by me and others and log out  
