@@ -22,10 +22,10 @@ On nähtav, et osa andmetest laaditakse cache'ist tavalise lehe uuendamisel.
 # Pärast Optimeeringut:
 
 Jooksutasime samad testid pärast optimeerimise faasist, samade seadega. Jooksutamse aeg: 7,5 minutit.
-![JMeter test Results](http://imgur.com/qN7xFgO)
+![JMeter test Results](http://imgur.com/EOPg8Y4.png)
 
 _'Full page reload' (Ctrl + F5) kaudu_
-![Full page reload](http://imgur.com/l5Z7q1G.png)
+![Full page reload](http://imgur.com/x8KW36Y.png)
 
 _Ja tavalise 'reload' (F5) kaudu_
-![Browser Full Reload](http://imgur.com/TWZk3zB.png)
+![Browser Full Reload](http://imgur.com/lb4QBzs.png)
