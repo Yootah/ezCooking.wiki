@@ -18,10 +18,26 @@ _Ja tavalise 'reload' (F5) kaudu_
 
 On näha, et osa andmetest laaditakse cache'ist tavalise lehe uuendamisel.
 
+# OPTIMEERING
+
+Google Pagespeed andis meile esialgu järmised tulemused:
+![Desktop before](http://i.imgur.com/39Zfxo7.png)
+![Mobile before](http://i.imgur.com/nfM0Vnm.png)
+
+Tulemuste parandamiseks tegime järgmist:
+* minimeerisime Javascript ja CSS failid
+* tõstsime lühemad CSS failid üheks suuremaks
+* lisasime .htacessi faili koodi cache-kontrolli ja faili kompresseerimise jaoks
+* märkisime config failis gzipi kasutamise parameetri TRUE'ks
+* katsetasime asünkroonsete skriptidega, aga lõpuks jätsime need välja
+  
+Optimeerimise käigus juhtus meil suuremat sorti avarii, mille tõttu pidime koodi tunduvalt hiljem esitama. Millegipärast hakkas veebirakendus kuvama ainult pealehe inglisekeelset ja sisselogitud versiooni, kus ükski nupp ei tööta jne. Olime päris pikalt paanikas, proovisime ilma cache'ita, muutsime skriptide asukohta, siis võtsime hunniku muudatusi tagasi, et need hiljem uuesti tagasi panna... Pidime ka mitmed testitulemused maha arvama ning kõike uuesti tegema.  
+
+Lõpuks me ei saanudki teada, mis avarii põhjuseks oli, sest ühel hetkel tegime kõik "hard refreshi" pealehele ja kõik hakkas maagiliselt tööle. Ülalnimetatud optimeeringud ikkagi säilisid, aga neile lisaks pidime ajutiselt kinni keerama Google Mapi API, sest sellega suhtlemine läks järsku katki ja keegi siiamaani ei tea, miks. Vahest toimus uuendus ja meil on ikka veel vana versioon. Selle katsume viimaseks etapiks uuesti tagasi tuua. 
 
 # Pärast Optimeeringut:
 
-Jooksutasime samad testid pärast optimeerimise faasi, samade seadetega. Jooksutamse aeg: 7,5 minutit. 
+Jooksutasime jõudlustestid pärast optimeerimise faasi, samade seadetega. Jooksutamse aeg: 7,5 minutit. 
 ![JMeter test Results](http://imgur.com/EOPg8Y4.png)
 Paranenud on ka keskmine.
 
@@ -30,3 +46,14 @@ _'Full page reload' (Ctrl + F5) kaudu_
 
 _Ja tavalise 'reload' (F5) kaudu_
 ![Browser Full Reload](http://imgur.com/lb4QBzs.png)
+
+Google Pagespeedi hinnang paranes veidi:
+![Desktop after](http://i.imgur.com/GEdBUCm.png)
+![Mobile after](http://i.imgur.com/JDhh2v8.png)
+
+Kuid paistab, et see tööriist ikkagi ei arvesta asjaoluga, et meil on nüüd küll lubatud gzip ja cache expiry time. Gzipi tõestuseks: 
+![Gzip proof](http://i.imgur.com/9Mdn2tJ.png)
+Ning YSlow annab meile ka parema hinnangu (varasemast pilti kahjuks pole, aga see oli enne samuti 70-midagi):
+![YSlow Grade](http://i.imgur.com/GrUxTHo.png)  
+  
+Kokkuvõttes võib öelda, et need mõõdikud töötavad kõik erinevalt ning see tekitas palju segadust. Kuid meie kiirus on tunduvalt paranenud ning optimeerimisvõtted on samuti tehtud. 
