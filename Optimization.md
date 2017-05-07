@@ -5,3 +5,15 @@ Selles etappis me jooksutasime testid selleks, et kontrollida, kuidas meie veebi
 ![JMeter test Results](http://i.imgur.com/jhDPtnC.png)
 
 Kõik leheküljed laadisid keskmiselt kiirem kui 0,5 sekundit. See annab võimalust võrrelda selle lehtide suurust nende jooksutavusega.
+
+## Brauseri laadimise analüüs
+
+Lisaselt uurisime, kuidas toimub lehtede laadimine arvutisse. Siin on näidatud, kuidas laaditakse elemendid [Log In lehe](http://ezcooking.cs.ut.ee/login#/simple) jaoks:
+
+_'Full page reload' (Ctrl + F5) kaudu_
+![Full page reload](http://imgur.com/l5Z7q1G.png)
+
+_Ja tavalise 'reload' (F5) kaudu_
+![Browser Full Reload](http://imgur.com/TWZk3zB.png)
+
+On nähtav, et osa andmetest laaditakse cache'ist tavalise lehe uuendamisel.
