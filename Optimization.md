@@ -1,6 +1,6 @@
 # JÕUDLUSTESTID
 (Tehtud: Etapp 6)
-Selles etappis me jooksutasime jõudlustestid selleks, et kontrollida, kuidas meie veebirakendus jooksutab. Selleks kasutasime Apache JMeter'it. "Thread Group"-i seaded olid sellised, panime 25 kasutajat, ja kokku +-60 loop'i. Lisaselt, oli tehtud mitu testi väikse Thread'i arvuga, osa nendest ei oli lisatud lõpp tulemusele
+Selles etappis me jooksutasime jõudlustestid selleks, et kontrollida, kuidas meie veebirakendus jooksutab. Selleks kasutasime Apache JMeter'it. "Thread Group"-i seaded olid sellised, panime 25 kasutajat, ja kokku +-60 loop'i. Lisaselt, oli tehtud mitu testi väikse Thread'i arvuga, osa nendest ei oli lisatud lõpp tulemusele. Kogu töötamise aeg: 10 minutit
 
 ![JMeter test Results](http://i.imgur.com/jhDPtnC.png)
 
@@ -17,3 +17,15 @@ _Ja tavalise 'reload' (F5) kaudu_
 ![Browser Full Reload](http://imgur.com/TWZk3zB.png)
 
 On nähtav, et osa andmetest laaditakse cache'ist tavalise lehe uuendamisel.
+
+
+# Pärast Optimeeringut:
+
+Jooksutasime samad testid pärast optimeerimise faasist, samade seadega. Jooksutamse aeg: 7,5 minutit.
+![JMeter test Results](http://imgur.com/qN7xFgO)
+
+_'Full page reload' (Ctrl + F5) kaudu_
+![Full page reload](http://imgur.com/l5Z7q1G.png)
+
+_Ja tavalise 'reload' (F5) kaudu_
+![Browser Full Reload](http://imgur.com/TWZk3zB.png)
