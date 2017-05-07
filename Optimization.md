@@ -1,3 +1,6 @@
+# AUTOMAATTESTID
+Koostasime vastavalt oma [kasutusjuhtudele](https://github.com/Yootah/ezCooking/wiki/Optimization) seitse automaattesti. 
+
 # JÕUDLUSTESTID
 (Tehtud: Etapp 6)
 Selles etapis me jooksutasime jõudlusteste selleks, et kontrollida, kui kiiresti meie veebirakendus jookseb. Selleks kasutasime Apache JMeter'it. "Thread Group"-i seaded olid sellised, panime 25 kasutajat, ja kokku +-60 loop'i. Lisaks oli tehtud mitu testi väikse Thread'i arvuga, osa nendest ei oli lisatud lõpp tulemusele. Kogu töötamise aeg: 10 minutit
