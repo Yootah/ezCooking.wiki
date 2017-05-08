@@ -59,7 +59,8 @@ Google Pagespeedi hinnang paranes veidi:
 
 Kuid paistab, et see tööriist ikkagi ei arvesta asjaoluga, et meil on nüüd küll lubatud gzip ja cache expiry time. Gzipi tõestuseks: 
 ![Gzip proof](http://i.imgur.com/9Mdn2tJ.png)
-Ning YSlow annab meile ka parema hinnangu (varasemast pilti kahjuks pole, aga see oli enne samuti 70-midagi):
+Ning YSlow annab meile ka parema hinnangu: 84 punkti  
 ![YSlow Grade](http://i.imgur.com/GrUxTHo.png)  
+((varasemast pilti kahjuks pole, aga see oli enne samuti 70-midagi))
   
 Kokkuvõttes võib öelda, et need mõõdikud töötavad kõik erinevalt ning see tekitas palju segadust. Kuid meie kiirus on tunduvalt paranenud ning optimeerimisvõtted on samuti tehtud. 
