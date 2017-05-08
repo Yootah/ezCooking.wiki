@@ -2,7 +2,7 @@
 Koostasime vastavalt oma [kasutusjuhtudele](https://github.com/Yootah/ezCooking/wiki/Optimization) seitse automaattesti. Saime teada, et on mõistlik panna teatud sammud ootama, muidu küsitakse veebilehelt andmeid enne kui nad on laetud. Pärast seda viimast täiendust läksid kõik testid läbi. 
 ![Tests passed](http://i.imgur.com/S7CTS5f.png)
   
-[Testid saab alla laadida siit](https://www.file-upload.com/f07enoud0xjw) (Free download; ooteaeg 30s)
+[Testid saab alla laadida siit](https://www.file-upload.com/f07enoud0xjw) (Free download -> ooteaeg 30s -> Create Download Link -> Click Here to Download)
 
 # JÕUDLUSTESTID
 (Tehtud: Etapp 6)
