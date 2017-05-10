@@ -1,4 +1,4 @@
-Kuuendaks etapiks tegime veel kaks 2punkti võtet:
+Kuuendaks etapiks tegime veel kaks 3punkti võtet:
 * (võte 2.3) Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
 * (võte 2.1) Andmete surumine
 
