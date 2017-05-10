@@ -33,8 +33,8 @@ Google Pagespeed andis meile esialgu järmised tulemused:
 Tulemuste parandamiseks tegime järgmist:
 * minimeerisime Javascript ja CSS failid
 * tõstsime lühemad CSS failid üheks suuremaks
-* lisasime .htacessi faili koodi cache-kontrolli ja faili kompresseerimise jaoks
-* märkisime config failis gzipi kasutamise parameetri TRUE'ks
+* lisasime [.htacessi faili](https://github.com/Yootah/ezCooking/blob/3954a375e0ef95c34be24ec814a140e395bb363c/Codeigniter/application/.htaccess#L7-L66) koodi cache-kontrolli ja faili kompresseerimise jaoks
+* märkisime config failis [gzipi kasutamise parameetri](https://github.com/Yootah/ezCooking/blob/master/Codeigniter/application/config/config.php#L478) TRUE'ks
 * katsetasime asünkroonsete skriptidega, aga lõpuks jätsime need välja
   
 Optimeerimise käigus juhtus meil suuremat sorti avarii, mille tõttu pidime koodi tunduvalt hiljem esitama. Millegipärast hakkas veebirakendus kuvama ainult pealehe inglisekeelset ja sisselogitud versiooni, kus ükski nupp ei tööta jne. Olime päris pikalt paanikas, proovisime ilma cache'ita, muutsime skriptide asukohta, siis võtsime hunniku muudatusi tagasi, et need hiljem uuesti tagasi panna... Pidime ka mitmed testitulemused maha arvama ning kõike uuesti tegema.  
