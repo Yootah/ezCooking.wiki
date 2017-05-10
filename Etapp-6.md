@@ -9,5 +9,5 @@ Samuti tegime viimased 6punkti võtted:
 * (võte 3.3) Automaattestid
 * (võte 3.4) Jõudlustestid
 
-Neist kõigist aga lähemal meie [optimiseerimisraportis](https://github.com/Yootah/ezCooking/wiki/Optimization).
+Neist kõigist aga lähemalt meie [optimiseerimisraportis](https://github.com/Yootah/ezCooking/wiki/Optimization).
  
