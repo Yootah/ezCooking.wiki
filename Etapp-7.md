@@ -13,7 +13,10 @@ Profiiliehele tegime järgmised muudatused:
 * Uue postituse nupp on nüüd siin lehel!
 
 ## Muud parandused
-Tõime tagasi [google mapi](http://ezcooking.cs.ut.ee/aboutus), mis kadus vahepeal ära, sest olime kogemata API skriptiviited välja jätnud ja meie API võti vist ka aegus. Teiseks täiendasime tõlkeid: nüüd on ära eksimise leht (nt http://ezcooking.cs.ut.ee/nothing) ning [väljalogimise leht](http://ezcooking.cs.ut.ee/logout) saadaval ka eesti keeles. Leheüleselt on ka muid uusi pisemaid tõlkeid, mida pole ehk tarvis loetleda. 
+* Tõime tagasi [google mapi](http://ezcooking.cs.ut.ee/aboutus), mis kadus vahepeal ära, sest olime kogemata API skriptiviited välja jätnud ja meie API võti vist ka aegus. 
+* Täiendasime tõlkeid: nüüd on ära eksimise leht (nt http://ezcooking.cs.ut.ee/nothing) ning [väljalogimise leht](http://ezcooking.cs.ut.ee/logout) saadaval ka eesti keeles. 
+* Leheüleselt on lisatud ka muid pisemaid tõlkeid, mida pole ehk tarvis loetleda...
+* SQL ohutus: eelnevalt oli meil mõnes kohas ([vt Search_Model muudatusi] SQL päring koostatud _string concatenation_'i teel. Muutsime need kohad ära kasutamaks codeigniteri eeldefineeritud päringuid, et kasutajasisendit saniteeritaks (https://github.com/Yootah/ezCooking/commit/2dc536c587aca223819243c6f953925aaf70aa12)).
 
 ## Väiksemad kosmeetilised muudatused
 * Navigatsiooniriba on paremini joondatud (keeled paremal ääres) ning nupud olulisuse järjekorras
