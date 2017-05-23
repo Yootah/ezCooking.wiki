@@ -17,6 +17,7 @@
 [4. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-4)  
 [5. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-5)  
 [6. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-6)  
+[7. Etapp](https://github.com/Yootah/ezCooking/wiki/Etapp-7)  
 
 ## Meeskond
 Juta Mae  
