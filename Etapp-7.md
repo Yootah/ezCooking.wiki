@@ -26,7 +26,7 @@ Profiiliehele tegime järgmised muudatused:
 * [Pealehe](http://ezcooking.cs.ut.ee) nuppudel (uudiste all) on nüüd pisipildid
 * Uudiste, Otsingu ning Meist lehel on pealkirja ees samuti isetehtud pisipildid. Need teevad veebilehe natuke elavamaks!
 * Sisukaardi link on footeris
-* Sisukaart ise on korrastatud - sisselogitud/külalise lingid eraldi ning konkreetseid postitusi ei näidata (aga saab minna 
+* Sisukaart ise on korrastatud - sisselogitud/külalise lingid eraldi ning konkreetseid postitusi ei näidata (aga saab minna juhusliku postituse lehele) 
 * ja kõige lõpuks...
 
 ## ...meie maskott!
