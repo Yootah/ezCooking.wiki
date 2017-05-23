@@ -30,7 +30,7 @@ Profiiliehele tegime järgmised muudatused:
 * ja kõige lõpuks...
 
 ## ...meie maskott!
-Meie pealehe allosas on nüüd isetehtud illustratsioon. See on kiisukokk Spattie, kes armastab lihtsaid retsepte ^_^ 
+Meie pealehe allosas on nüüd isetehtud illustratsioon. See on kiisukokk Spattie, kes armastab lihtsaid retsepte ^_^   
 ![Spattie the kitty cook](http://ezcooking.cs.ut.ee/images/kitty_cook.png)  
 
 Meil on veel mõned kosmeetilised ideed, mille võime viimasel hetkel ellu viia... aga detailid on hetkel salastatud!
